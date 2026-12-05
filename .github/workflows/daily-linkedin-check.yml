@@ -21,7 +21,7 @@ jobs:
           fetch-depth: 0  # full history so the pre-push rebase can't hit shallow-clone issues
       # uv installs the Python version in .python-version.
       - name: Set up uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
       # Install the exact versions in uv.lock, including indirect dependencies, so an
       # upstream release can't change an unattended run. The project itself isn't
       # installed because the code runs from src/, and --no-sync below keeps uv run
